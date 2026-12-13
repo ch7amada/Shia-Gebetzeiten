@@ -103,3 +103,7 @@ adb shell am start -n de.gebetszeiten.hamburg/.MainActivity
 ## Contributing
 
 Keep changes focused, preserve offline behavior and calculation compatibility, and run the relevant unit tests, lint, and build checks before opening a pull request. UI changes should consider light/dark themes, large text, RTL, reduced motion, and compact/expanded window sizes.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE). Copies and substantial portions of the code must retain the copyright and license notice.
