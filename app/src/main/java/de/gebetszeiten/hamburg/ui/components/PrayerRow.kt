@@ -6,7 +6,17 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Bedtime
+import androidx.compose.material.icons.rounded.Brightness3
+import androidx.compose.material.icons.rounded.DarkMode
+import androidx.compose.material.icons.rounded.LightMode
+import androidx.compose.material.icons.rounded.NightsStay
+import androidx.compose.material.icons.rounded.WbSunny
+import androidx.compose.material.icons.rounded.WbTwilight
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -15,6 +25,7 @@ import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.semantics
@@ -23,6 +34,7 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import de.gebetszeiten.hamburg.R
 import de.gebetszeiten.hamburg.calculation.OBLIGATORY_PRAYERS
+import de.gebetszeiten.hamburg.calculation.Prayer
 import de.gebetszeiten.hamburg.calculation.PrayerTime
 import de.gebetszeiten.hamburg.calculation.TimeQuality
 import java.time.LocalDate
@@ -64,11 +76,35 @@ fun PrayerRow(
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .heightIn(min = 56.dp)
-                .padding(horizontal = 18.dp, vertical = 12.dp),
+                .heightIn(min = 68.dp)
+                .padding(horizontal = 14.dp, vertical = 12.dp),
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.SpaceBetween
+            horizontalArrangement = Arrangement.spacedBy(12.dp)
         ) {
+            Surface(
+                shape = RoundedCornerShape(14.dp),
+                color = if (isHighlighted) {
+                    MaterialTheme.colorScheme.primary
+                } else {
+                    MaterialTheme.colorScheme.surfaceContainerHigh
+                },
+                contentColor = if (isHighlighted) {
+                    MaterialTheme.colorScheme.onPrimary
+                } else if (isObligatory) {
+                    MaterialTheme.colorScheme.primary
+                } else {
+                    MaterialTheme.colorScheme.onSurfaceVariant
+                }
+            ) {
+                Icon(
+                    imageVector = prayerIcon(prayerTime.prayer),
+                    contentDescription = null,
+                    modifier = Modifier
+                        .size(44.dp)
+                        .padding(11.dp)
+                )
+            }
+
             Column(
                 modifier = Modifier.weight(1f),
                 verticalArrangement = Arrangement.spacedBy(2.dp)
@@ -133,12 +169,28 @@ fun PrayerRow(
                 CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Ltr) {
                     Text(
                         text = formattedTime,
-                        style = MaterialTheme.typography.titleMedium.copy(
-                            fontWeight = if (isHighlighted || isObligatory) FontWeight.SemiBold else FontWeight.Medium
-                        )
+                        style = if (isHighlighted) {
+                            MaterialTheme.typography.titleLarge
+                        } else {
+                            MaterialTheme.typography.titleMedium.copy(
+                                fontWeight = if (isObligatory) FontWeight.SemiBold else FontWeight.Medium
+                            )
+                        }
                     )
                 }
             }
         }
     }
+}
+
+fun prayerIcon(prayer: Prayer): ImageVector = when (prayer) {
+    Prayer.IMSAK -> Icons.Rounded.Bedtime
+    Prayer.FAJR -> Icons.Rounded.NightsStay
+    Prayer.SUNRISE -> Icons.Rounded.WbTwilight
+    Prayer.DHUHR -> Icons.Rounded.WbSunny
+    Prayer.ASR -> Icons.Rounded.LightMode
+    Prayer.SUNSET -> Icons.Rounded.WbTwilight
+    Prayer.MAGHRIB -> Icons.Rounded.Brightness3
+    Prayer.ISHA -> Icons.Rounded.DarkMode
+    Prayer.MIDNIGHT -> Icons.Rounded.Bedtime
 }

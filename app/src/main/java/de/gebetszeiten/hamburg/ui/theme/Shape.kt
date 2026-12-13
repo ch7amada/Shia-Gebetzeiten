@@ -5,19 +5,26 @@ import androidx.compose.material3.Shapes
 import androidx.compose.ui.unit.dp
 
 val GebetszeitenShapes = Shapes(
-    extraSmall = RoundedCornerShape(6.dp),
+    extraSmall = RoundedCornerShape(8.dp),
     small = RoundedCornerShape(12.dp),
-    medium = RoundedCornerShape(18.dp),
-    large = RoundedCornerShape(24.dp),
-    extraLarge = RoundedCornerShape(28.dp)
+    medium = RoundedCornerShape(20.dp),
+    large = RoundedCornerShape(28.dp),
+    extraLarge = RoundedCornerShape(32.dp)
+)
+
+val HeroShape = RoundedCornerShape(
+    topStart = 36.dp,
+    topEnd = 36.dp,
+    bottomStart = 36.dp,
+    bottomEnd = 12.dp
 )
 
 object SegmentedListShapes {
-    val Top = RoundedCornerShape(topStart = 20.dp, topEnd = 20.dp, bottomStart = 6.dp, bottomEnd = 6.dp)
-    val Middle = RoundedCornerShape(6.dp)
-    val Bottom = RoundedCornerShape(topStart = 6.dp, topEnd = 6.dp, bottomStart = 20.dp, bottomEnd = 20.dp)
-    val Single = RoundedCornerShape(20.dp)
-    val Active = RoundedCornerShape(16.dp)
+    val Top = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp, bottomStart = 8.dp, bottomEnd = 8.dp)
+    val Middle = RoundedCornerShape(8.dp)
+    val Bottom = RoundedCornerShape(topStart = 8.dp, topEnd = 8.dp, bottomStart = 24.dp, bottomEnd = 24.dp)
+    val Single = RoundedCornerShape(24.dp)
+    val Active = RoundedCornerShape(20.dp)
 
     fun forIndex(index: Int, total: Int): RoundedCornerShape = when {
         total <= 1 -> Single

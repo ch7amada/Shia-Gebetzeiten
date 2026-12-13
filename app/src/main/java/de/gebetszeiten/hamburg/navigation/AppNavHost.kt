@@ -17,6 +17,7 @@ import androidx.compose.material.icons.rounded.Explore
 import androidx.compose.material.icons.rounded.Schedule
 import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.NavigationRail
@@ -186,7 +187,10 @@ fun AppNavHost(
         contentWindowInsets = WindowInsets.safeDrawing,
         bottomBar = {
             if (showMainNavigation && !useNavigationRail) {
-                NavigationBar {
+                NavigationBar(
+                    containerColor = MaterialTheme.colorScheme.surfaceContainerLow,
+                    tonalElevation = 0.dp
+                ) {
                     TopLevelDestinations.forEach { dest ->
                         val selected = currentDestination?.hierarchy?.any {
                             it.hasRoute(dest.route::class)
@@ -215,7 +219,9 @@ fun AppNavHost(
                 .padding(innerPadding)
         ) {
             if (showMainNavigation && useNavigationRail) {
-                NavigationRail {
+                NavigationRail(
+                    containerColor = MaterialTheme.colorScheme.surfaceContainerLow
+                ) {
                     TopLevelDestinations.forEach { dest ->
                         val selected = currentDestination?.hierarchy?.any {
                             it.hasRoute(dest.route::class)
@@ -248,9 +254,6 @@ fun AppNavHost(
                             viewModel = todayViewModel,
                             onOpenLocation = {
                                 navController.navigate(LocationRoute(isInitialSetup = false))
-                            },
-                            onOpenSettings = {
-                                navigateTopLevel(SettingsRoute)
                             }
                         )
                     }

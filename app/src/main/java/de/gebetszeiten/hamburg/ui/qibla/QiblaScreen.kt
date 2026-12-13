@@ -31,6 +31,7 @@ import androidx.compose.material.icons.rounded.WarningAmber
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -64,6 +65,7 @@ import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import de.gebetszeiten.hamburg.R
 import de.gebetszeiten.hamburg.calculation.QiblaStatus
+import de.gebetszeiten.hamburg.ui.theme.HeroShape
 import java.util.Locale
 import kotlin.math.abs
 import kotlin.math.cos
@@ -183,16 +185,16 @@ fun QiblaScreen(
 
                             // Hero numeric card
                             Surface(
-                                shape = RoundedCornerShape(28.dp),
+                                shape = HeroShape,
                                 color = if (isAligned) {
-                                    MaterialTheme.colorScheme.primaryContainer
+                                    MaterialTheme.colorScheme.primary
                                 } else {
-                                    MaterialTheme.colorScheme.surfaceContainerHigh
+                                    MaterialTheme.colorScheme.secondaryContainer
                                 },
                                 contentColor = if (isAligned) {
-                                    MaterialTheme.colorScheme.onPrimaryContainer
+                                    MaterialTheme.colorScheme.onPrimary
                                 } else {
-                                    MaterialTheme.colorScheme.onSurface
+                                    MaterialTheme.colorScheme.onSecondaryContainer
                                 },
                                 modifier = Modifier.fillMaxWidth()
                             ) {
@@ -219,7 +221,7 @@ fun QiblaScreen(
                                             result.distanceKm.toInt()
                                         ),
                                         style = MaterialTheme.typography.bodyMedium,
-                                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                                        color = LocalContentColor.current.copy(alpha = 0.78f)
                                     )
                                     if (isAligned) {
                                         Text(

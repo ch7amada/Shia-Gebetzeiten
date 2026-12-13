@@ -14,17 +14,14 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.sizeIn
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.ArrowDropDown
 import androidx.compose.material.icons.rounded.Info
 import androidx.compose.material.icons.rounded.LocationOn
-import androidx.compose.material.icons.rounded.Settings
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
@@ -53,7 +50,6 @@ import java.util.Locale
 fun TodayScreen(
     viewModel: TodayViewModel,
     onOpenLocation: () -> Unit,
-    onOpenSettings: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     val state by viewModel.uiState.collectAsStateWithLifecycle()
@@ -130,8 +126,8 @@ fun TodayScreen(
                     modifier = Modifier
                         .widthIn(max = 720.dp)
                         .fillMaxSize(),
-                    contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
-                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                    contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp),
+                    verticalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
                     item(key = "header") {
                         Row(
@@ -146,14 +142,14 @@ fun TodayScreen(
                                 )
                                 Surface(
                                     onClick = onOpenLocation,
-                                    shape = RoundedCornerShape(12.dp),
-                                    color = MaterialTheme.colorScheme.surface,
+                                    shape = RoundedCornerShape(16.dp),
+                                    color = MaterialTheme.colorScheme.surfaceContainerLow,
                                     modifier = Modifier.sizeIn(minHeight = 48.dp)
                                 ) {
                                     Row(
                                         verticalAlignment = Alignment.CenterVertically,
-                                        horizontalArrangement = Arrangement.spacedBy(4.dp),
-                                        modifier = Modifier.padding(vertical = 8.dp, horizontal = 2.dp)
+                                        horizontalArrangement = Arrangement.spacedBy(6.dp),
+                                        modifier = Modifier.padding(vertical = 8.dp, horizontal = 10.dp)
                                     ) {
                                         Icon(
                                             imageVector = Icons.Rounded.LocationOn,
@@ -164,29 +160,29 @@ fun TodayScreen(
                                         Text(
                                             text = location.displayTitle,
                                             style = MaterialTheme.typography.titleSmall,
-                                            color = MaterialTheme.colorScheme.primary,
                                             maxLines = 1,
                                             overflow = TextOverflow.Ellipsis
                                         )
                                         Icon(
                                             imageVector = Icons.Rounded.ArrowDropDown,
                                             contentDescription = stringResource(R.string.cd_change_location),
-                                            tint = MaterialTheme.colorScheme.primary
+                                            tint = MaterialTheme.colorScheme.onSurfaceVariant
                                         )
                                     }
                                 }
                             }
-
-                            IconButton(
-                                onClick = onOpenSettings,
-                                modifier = Modifier.sizeIn(minWidth = 48.dp, minHeight = 48.dp)
-                            ) {
-                                Icon(
-                                    imageVector = Icons.Rounded.Settings,
-                                    contentDescription = stringResource(R.string.nav_settings)
-                                )
-                            }
                         }
+                    }
+
+                    item(key = "hero_card") {
+                        NextPrayerCard(
+                            snapshot = state.nextPrayer,
+                            referenceDate = state.selectedDate,
+                            isViewingToday = state.isViewingToday,
+                            hasInvalidOffsets = state.hasInvalidOffsets,
+                            use24HourFormat = state.use24HourFormat,
+                            locale = locale
+                        )
                     }
 
                     item(key = "date_selector") {
@@ -214,42 +210,28 @@ fun TodayScreen(
                         )
                     }
 
-                    item(key = "hero_card") {
-                        NextPrayerCard(
-                            snapshot = state.nextPrayer,
-                            referenceDate = state.selectedDate,
-                            isViewingToday = state.isViewingToday,
-                            hasInvalidOffsets = state.hasInvalidOffsets,
-                            use24HourFormat = state.use24HourFormat,
-                            locale = locale
-                        )
-                    }
+                    item(key = "prayer_list") {
+                        Column(verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                            state.times.forEachIndexed { index, prayerTime ->
+                                val isHighlighted = state.isViewingToday &&
+                                    state.nextPrayer?.nextPrayer?.prayer == prayerTime.prayer &&
+                                    state.nextPrayer?.sourceDayDate == state.selectedDate
+                                val shape = if (isHighlighted) {
+                                    SegmentedListShapes.Active
+                                } else {
+                                    SegmentedListShapes.forIndex(index, state.times.size)
+                                }
 
-                    item(key = "spacer_before_list") {
-                        Spacer(modifier = Modifier.height(4.dp))
-                    }
-
-                    itemsIndexed(
-                        items = state.times,
-                        key = { _, item -> item.prayer.name }
-                    ) { index, prayerTime ->
-                        val isHighlighted = state.isViewingToday &&
-                            state.nextPrayer?.nextPrayer?.prayer == prayerTime.prayer &&
-                            state.nextPrayer?.sourceDayDate == state.selectedDate
-                        val shape = if (isHighlighted) {
-                            SegmentedListShapes.Active
-                        } else {
-                            SegmentedListShapes.forIndex(index, state.times.size)
+                                PrayerRow(
+                                    prayerTime = prayerTime,
+                                    referenceDate = state.selectedDate,
+                                    isHighlighted = isHighlighted,
+                                    use24HourFormat = state.use24HourFormat,
+                                    locale = locale,
+                                    shape = shape
+                                )
+                            }
                         }
-
-                        PrayerRow(
-                            prayerTime = prayerTime,
-                            referenceDate = state.selectedDate,
-                            isHighlighted = isHighlighted,
-                            use24HourFormat = state.use24HourFormat,
-                            locale = locale,
-                            shape = shape
-                        )
                     }
 
                     if (state.hasAdjustedTimes || state.hasUnavailableTimes || state.hasManualOffsets) {
