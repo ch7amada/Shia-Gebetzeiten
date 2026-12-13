@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Prayer Times</string>
+    <string name="app_name">Shia Gebetzeiten</string>
 
     <!-- Main Navigation (4 destinations) -->
     <string name="nav_today">Today</string>
@@ -139,6 +139,8 @@
     <string name="language_arabic">العربية</string>
 
     <!-- About Screen -->
+    <string name="about_general_body">Shia prayer times, calculated privately on your device.\nDeveloper: @ch7amada\nGitHub: github.com/ch7amada</string>
+    <string name="about_open_github">Open GitHub profile</string>
     <string name="about_method_card_title">Active Calculation Parameters</string>
     <string name="about_method_card_body">Angles: Fajr %1$.1f°, Maghrib %2$.1f°, Isha %3$.1f°, Horizon %4$.3f° (altitude 0 m).\nProfile: %5$s\nHigh-latitude rule: %6$s\nTime zone: %7$s\n\nAll times are rounded to the nearest full minute after two astronomical iteration passes.</string>
     <string name="about_disclaimer_title">Astronomical Calculation Notice</string>

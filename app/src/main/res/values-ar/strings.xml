@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">أوقات الصلاة</string>
+    <string name="app_name">Shia Gebetzeiten</string>
 
     <!-- التنقل الرئيسي (4 وجهات) -->
     <string name="nav_today">اليوم</string>
@@ -139,6 +139,8 @@
     <string name="language_arabic">العربية</string>
 
     <!-- حول التطبيق -->
+    <string name="about_general_body">أوقات الصلاة الشيعية، تُحسب بخصوصية على جهازك.\nالمطور: @ch7amada\nGitHub: github.com/ch7amada</string>
+    <string name="about_open_github">فتح الملف الشخصي على GitHub</string>
     <string name="about_method_card_title">معاملات الحساب النشطة</string>
     <string name="about_method_card_body">الزوايا: الفجر %1$.1f°، المغرب %2$.1f°، العشاء %3$.1f°، الأفق %4$.3f° (الارتفاع 0 م).\nالملف: %5$s\nقاعدة خطوط العرض العليا: %6$s\nالمنطقة الزمنية: %7$s\n\nتُقرّب جميع الأوقات إلى أقرب دقيقة كاملة بعد دورتي حساب فلكيتين.</string>
     <string name="about_disclaimer_title">تنويه الحساب الفلكي</string>

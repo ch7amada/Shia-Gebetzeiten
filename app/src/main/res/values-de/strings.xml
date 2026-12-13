@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Gebetszeiten</string>
+    <string name="app_name">Shia Gebetzeiten</string>
 
     <!-- Hauptnavigation (4 Ziele) -->
     <string name="nav_today">Heute</string>
@@ -139,6 +139,8 @@
     <string name="language_arabic">العربية</string>
 
     <!-- Über die App -->
+    <string name="about_general_body">Schia-Gebetzeiten, privat auf deinem Gerät berechnet.\nEntwickler: @ch7amada\nGitHub: github.com/ch7amada</string>
+    <string name="about_open_github">GitHub-Profil öffnen</string>
     <string name="about_method_card_title">Aktive Berechnungsparameter</string>
     <string name="about_method_card_body">Winkel: Fajr %1$.1f°, Maghrib %2$.1f°, Ischa %3$.1f°, Horizont %4$.3f° (Höhe 0 m).\nProfil: %5$s\nNachtregel: %6$s\nZeitzone: %7$s\n\nAlle Zeiten werden nach zwei astronomischen Berechnungsdurchläufen auf die nächste volle Minute gerundet.</string>
     <string name="about_disclaimer_title">Hinweis zur astronomischen Berechnung</string>
