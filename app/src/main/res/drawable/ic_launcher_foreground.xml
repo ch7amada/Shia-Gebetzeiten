@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Original minimal geometric crescent + horizon arc -->
+    <path
+        android:fillColor="#A7F2DA"
+        android:pathData="M56,28A26,26 0 1,0 77,69A20,20 0 1,1 56,28Z" />
+    <path
+        android:fillColor="#EBC06E"
+        android:pathData="M68,37L70.2,41.6L75.2,42.3L71.6,45.8L72.4,50.8L68,48.5L63.6,50.8L64.4,45.8L60.8,42.3L65.8,41.6Z" />
+    <path
+        android:strokeColor="#A7F2DA"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M30,78L78,78" />
+</vector>

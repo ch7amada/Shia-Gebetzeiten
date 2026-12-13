@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gebetszeiten</string>
+
+    <!-- Hauptnavigation (4 Ziele) -->
+    <string name="nav_today">Heute</string>
+    <string name="nav_calendar">Kalender</string>
+    <string name="nav_qibla">Qibla</string>
+    <string name="nav_settings">Einstellungen</string>
+
+    <!-- Gebetsnamen -->
+    <string name="prayer_imsak">Imsak</string>
+    <string name="prayer_fajr">Fajr</string>
+    <string name="prayer_sunrise">Sonnenaufgang</string>
+    <string name="prayer_dhuhr">Dhuhr</string>
+    <string name="prayer_asr">Asr</string>
+    <string name="prayer_sunset">Sonnenuntergang</string>
+    <string name="prayer_maghrib">Maghrib</string>
+    <string name="prayer_isha">Ischa</string>
+    <string name="prayer_midnight">Islamische Mitternacht</string>
+
+    <!-- Nachtregeln -->
+    <string name="high_lat_night_middle">Nachtmitte</string>
+    <string name="high_lat_night_middle_desc">Begrenzt Dämmerungszeiten auf die Hälfte der Nachtdauer (Profilstandard).</string>
+    <string name="high_lat_angle_based">Winkelbasiert</string>
+    <string name="high_lat_angle_based_desc">Anteil der Nacht proportional zu den Winkeln von Fajr, Maghrib und Ischa.</string>
+    <string name="high_lat_one_seventh">Ein Siebtel</string>
+    <string name="high_lat_one_seventh_desc">Begrenzt Dämmerungszeiten auf ein Siebtel der Nacht.</string>
+    <string name="high_lat_none">Keine</string>
+    <string name="high_lat_none_desc">Streng astronomisch; nicht erreichbare Zeiten werden als unverfügbar markiert.</string>
+
+    <!-- Zeitqualität -->
+    <string name="quality_astronomical">Astronomisch</string>
+    <string name="quality_adjusted">Angepasst</string>
+    <string name="quality_adjusted_short">Angepasst</string>
+    <string name="quality_derived">Abgeleitet</string>
+    <string name="quality_unavailable">Nicht verfügbar</string>
+
+    <!-- Heute -->
+    <string name="today_method_status">Hamburg-Methode · Offline · %1$s · %2$s</string>
+    <string name="next_prayer_label">Nächstes Gebet: %1$s</string>
+    <string name="countdown_prefix">Noch</string>
+    <string name="badge_next">Nächstes</string>
+    <string name="next_day_tag">+1 Tag</string>
+    <string name="action_today">Heute</string>
+    <string name="action_choose_location">Standort wählen</string>
+    <string name="empty_location_title">Kein Standort gewählt</string>
+    <string name="empty_location_desc">Wähle einen Ort aus dem Offline-Städtekatalog oder gib Koordinaten ein, um Gebetszeiten lokal zu berechnen.</string>
+    <string name="non_today_banner_title">Anderes Datum ausgewählt</string>
+    <string name="non_today_banner_desc">Es werden die berechneten Zeiten für das gewählte Datum angezeigt. Für den Live-Countdown zu Heute wechseln.</string>
+    <string name="next_prayer_unavailable_title">Countdown nicht verfügbar</string>
+    <string name="next_prayer_unavailable_desc">Erforderliche Sonnenereignisse konnten für diesen Breitengrad und Tag nicht berechnet werden.</string>
+    <string name="offsets_invalid_title">Unplausible Minutenkorrekturen</string>
+    <string name="offsets_invalid_desc">Manuelle Korrekturen kehren die zeitliche Reihenfolge der Gebete um. Der Countdown ist pausiert, bis die Korrekturen angepasst werden.</string>
+    <string name="time_unavailable_hint">Astronomisches Ereignis tritt an diesem Tag nicht ein</string>
+    <string name="legend_adjusted">Angepasst: Eine Nachtregel für hohe Breitengrade wurde angewendet.</string>
+    <string name="legend_unavailable">— : Sonnenereignis tritt an diesem Breitengrad und Datum nicht ein.</string>
+    <string name="legend_manual_offsets">Manuelle Minutenkorrekturen sind in den Berechnungseinstellungen aktiv.</string>
+
+    <!-- Kalender -->
+    <string name="calendar_col_day">Tag</string>
+    <string name="action_open_day">Tag öffnen</string>
+
+    <!-- Qibla -->
+    <string name="qibla_bearing_label">Qibla-Richtung (ab geografisch Nord)</string>
+    <string name="qibla_distance_km">Entfernung zur Kaaba: %,d km</string>
+    <string name="qibla_aligned_label">Auf Qibla ausgerichtet</string>
+    <string name="qibla_device_heading">Ausrichtung: %1$d° (geografisch Nord)</string>
+    <string name="qibla_static_fallback_hint">Die Kompassrose zeigt die Qibla relativ zu geografisch Nord.</string>
+    <string name="qibla_no_sensor_title">Kein Kompasssensor verfügbar</string>
+    <string name="qibla_no_sensor_desc">Dieses Gerät bietet keine Magnetometer-/Rotationssensoren. Nutze den numerischen Gradwert oben mit einem Kompass.</string>
+    <string name="qibla_calibration_title">Kompass kalibrieren</string>
+    <string name="qibla_calibration_desc">Magnetische Störung erkannt. Bewege das Gerät in einer Achterbewegung fern von Metall oder Magneten.</string>
+    <string name="qibla_at_kaaba_title">An der Kaaba</string>
+    <string name="qibla_at_kaaba_desc">Der gewählte Standort liegt unmittelbar an der Kaaba; ein einzelner Azimutwert ist hier nicht eindeutig.</string>
+    <string name="qibla_antipode_title">Antipodenpunkt der Kaaba</string>
+    <string name="qibla_antipode_desc">Der gewählte Standort liegt direkt gegenüber der Kaaba; alle Großkreisrichtungen sind gleich weit entfernt.</string>
+
+    <!-- Standort -->
+    <string name="location_setup_title">Standort auswählen</string>
+    <string name="location_setup_subtitle">Alle Gebetszeiten werden lokal auf dem Gerät berechnet. Wähle einen Ort offline oder gib Koordinaten und Zeitzone ein.</string>
+    <string name="location_title">Standort</string>
+    <string name="location_tab_cities">Städte (Offline)</string>
+    <string name="location_tab_manual">Manuell</string>
+    <string name="location_search_hint">Stadt, Land oder Zeitzone suchen</string>
+    <string name="location_field_name">Ortsname (optional)</string>
+    <string name="location_field_lat">Breitengrad</string>
+    <string name="location_field_lon">Längengrad</string>
+    <string name="location_selected_zone">IANA-Zeitzone: %1$s</string>
+    <string name="location_zone_search_hint">IANA-Zeitzonen filtern (z. B. Europe/Berlin)</string>
+    <string name="location_custom_default_name">Eigener Standort</string>
+    <string name="location_error_lat">Breitengrad muss zwischen -90 und 90 liegen.</string>
+    <string name="location_error_lon">Längengrad muss zwischen -180 und 180 liegen.</string>
+    <string name="location_error_zone">Bitte eine gültige IANA-Zeitzone auswählen.</string>
+    <string name="action_save_location">Standort speichern</string>
+    <string name="action_use_current_location">Aktuellen Gerätestandort verwenden</string>
+    <string name="gps_confirm_timezone_hint">Koordinaten ermittelt. Bitte Ortsname und IANA-Zeitzone unten prüfen und speichern.</string>
+    <string name="gps_permission_denied">Standortberechtigung nicht erteilt. Du kannst jederzeit einen Ort offline wählen oder Koordinaten manuell eingeben.</string>
+    <string name="gps_providers_disabled">Standortdienste sind auf diesem Gerät deaktiviert.</string>
+    <string name="gps_timeout">GPS-Position konnte nicht rechtzeitig ermittelt werden. Im Freien erneut versuchen oder Ort offline wählen.</string>
+
+    <!-- Einstellungen -->
+    <string name="settings_location">Standort</string>
+    <string name="settings_location_unset">Nicht festgelegt</string>
+    <string name="settings_calculation">Berechnung</string>
+    <string name="settings_calculation_summary">Hamburg (17,7° / 4,5° / 15°) · %1$s</string>
+    <string name="settings_appearance">Erscheinungsbild</string>
+    <string name="settings_language">Sprache</string>
+    <string name="settings_about">Über die App &amp; Berechnung</string>
+    <string name="settings_about_summary">Winkel, Profilversion, Offline-Datenschutz</string>
+
+    <!-- Berechnungseinstellungen -->
+    <string name="calc_profile_title">Hamburg-Kompatibilitätsprofil</string>
+    <string name="calc_profile_angles">Fajr %1$.1f° · Maghrib %2$.1f° · Ischa %3$.1f°</string>
+    <string name="calc_profile_version">Profilversion: %1$s · Horizont 0,833° · 2 Durchläufe</string>
+    <string name="calc_high_lat_title">Nachtregel (hohe Breitengrade)</string>
+    <string name="calc_asr_title">Asr-Schattenfaktor</string>
+    <string name="calc_asr_standard">Standard (1×)</string>
+    <string name="calc_asr_factor_two">Faktor 2 (2×)</string>
+    <string name="calc_imsak_title">Imsak-Abstand</string>
+    <string name="calc_imsak_subtitle">Minuten vor Fajr</string>
+    <string name="calc_minutes_value">%1$d Min.</string>
+    <string name="calc_offsets_title">Manuelle Minutenkorrekturen</string>
+    <string name="calc_offsets_semantics">Werden je Ereignis einmal nach der Ableitung angewendet. Der Imsak-Abstand wird oben separat eingestellt.</string>
+    <string name="action_reset_offsets">Alle zurücksetzen</string>
+
+    <!-- Erscheinungsbild & Sprache -->
+    <string name="appearance_theme_section">Design</string>
+    <string name="theme_system">Systemstandard</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="appearance_dynamic_color">Dynamische Farben</string>
+    <string name="appearance_dynamic_color_desc">Verwendet Farben des Android-Hintergrundbilds statt der Petrol-Gold-Palette.</string>
+    <string name="appearance_24h_format">24-Stunden-Format</string>
+    <string name="appearance_24h_format_desc">Zeigt Gebetszeiten als 18:05 statt 06:05 PM an.</string>
+    <string name="language_system">Systemsprache</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">العربية</string>
+
+    <!-- Über die App -->
+    <string name="about_method_card_title">Aktive Berechnungsparameter</string>
+    <string name="about_method_card_body">Winkel: Fajr %1$.1f°, Maghrib %2$.1f°, Ischa %3$.1f°, Horizont %4$.3f° (Höhe 0 m).\nProfil: %5$s\nNachtregel: %6$s\nZeitzone: %7$s\n\nAlle Zeiten werden nach zwei astronomischen Berechnungsdurchläufen auf die nächste volle Minute gerundet.</string>
+    <string name="about_disclaimer_title">Hinweis zur astronomischen Berechnung</string>
+    <string name="about_disclaimer_body">Die Gebetszeiten werden lokal nach den Parametern der Hamburger Methode (Islamisches Zentrum Hamburg) astronomisch berechnet. Dies ist kein offiziell autorisierter Kalender des IZH und erhebt keinen Anspruch auf vollständige saisonale Identität mit Dritt-Apps, solange nicht alle saisonalen Vergleichstests abgeschlossen sind.</string>
+    <string name="about_privacy_title">Offline &amp; Datenschutz</string>
+    <string name="about_privacy_body">Diese App arbeitet vollständig offline ohne Internetberechtigung, ohne Server, ohne Telemetrie und ohne Tracking. Die Standortberechtigung ist optional und wird nur auf ausdrückliche Aktion genutzt. Es gibt keine Benachrichtigungen, Alarme oder Hintergrunddienste.</string>
+    <string name="about_version_title">Version</string>
+    <string name="about_version_body">App %1$s · Rechenkern %2$s</string>
+
+    <!-- Barrierefreiheit -->
+    <string name="cd_navigate_back">Zurück</string>
+    <string name="cd_change_location">Standort wechseln</string>
+    <string name="cd_previous_day">Vorheriger Tag</string>
+    <string name="cd_next_day">Nächster Tag</string>
+    <string name="cd_previous_month">Vorheriger Monat</string>
+    <string name="cd_next_month">Nächster Monat</string>
+    <string name="cd_increase">Erhöhen</string>
+    <string name="cd_decrease">Verringern</string>
+</resources>

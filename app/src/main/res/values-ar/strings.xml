@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">أوقات الصلاة</string>
+
+    <!-- التنقل الرئيسي (4 وجهات) -->
+    <string name="nav_today">اليوم</string>
+    <string name="nav_calendar">التقويم</string>
+    <string name="nav_qibla">القبلة</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- أسماء الصلوات -->
+    <string name="prayer_imsak">الإمساك</string>
+    <string name="prayer_fajr">الفجر</string>
+    <string name="prayer_sunrise">الشروق</string>
+    <string name="prayer_dhuhr">الظهر</string>
+    <string name="prayer_asr">العصر</string>
+    <string name="prayer_sunset">الغروب</string>
+    <string name="prayer_maghrib">المغرب</string>
+    <string name="prayer_isha">العشاء</string>
+    <string name="prayer_midnight">منتصف الليل الشرعي</string>
+
+    <!-- قواعد خطوط العرض العليا -->
+    <string name="high_lat_night_middle">منتصف الليل</string>
+    <string name="high_lat_night_middle_desc">يحد أوقات الشفق بنصف مدة الليل (الافتراضي للملف).</string>
+    <string name="high_lat_angle_based">حسب الزاوية</string>
+    <string name="high_lat_angle_based_desc">نسبة من الليل تتناسب مع زوايا الفجر والمغرب والعشاء.</string>
+    <string name="high_lat_one_seventh">سُبع الليل</string>
+    <string name="high_lat_one_seventh_desc">يحد أوقات الشفق بسُبع مدة الليل.</string>
+    <string name="high_lat_none">بدون تعديل</string>
+    <string name="high_lat_none_desc">حساب فلكي بحت فقط؛ الأوقات غير الممكنة تظهر كغير متوفرة.</string>
+
+    <!-- جودة الوقت -->
+    <string name="quality_astronomical">فلكي</string>
+    <string name="quality_adjusted">معدّل</string>
+    <string name="quality_adjusted_short">معدّل</string>
+    <string name="quality_derived">مشتق</string>
+    <string name="quality_unavailable">غير متوفر</string>
+
+    <!-- شاشة اليوم -->
+    <string name="today_method_status">طريقة هامبورغ · بدون إنترنت · %1$s · %2$s</string>
+    <string name="next_prayer_label">الصلاة القادمة: %1$s</string>
+    <string name="countdown_prefix">المتبقي</string>
+    <string name="badge_next">القادمة</string>
+    <string name="next_day_tag">+١ يوم</string>
+    <string name="action_today">اليوم</string>
+    <string name="action_choose_location">اختيار الموقع</string>
+    <string name="empty_location_title">لم يتم اختيار موقع</string>
+    <string name="empty_location_desc">اختر مدينة من القائمة المحلية أو أدخل الإحداثيات لحساب أوقات الصلاة محلياً على جهازك.</string>
+    <string name="non_today_banner_title">عرض تاريخ آخر</string>
+    <string name="non_today_banner_desc">يتم عرض الأوقات المحسوبة للتاريخ المختار. عد إلى اليوم لعرض العد التنازلي المباشر.</string>
+    <string name="next_prayer_unavailable_title">العد التنازلي غير متوفر</string>
+    <string name="next_prayer_unavailable_desc">تعذر حساب الظواهر الشمسية المطلوبة لخط العرض والتاريخ الحاليين.</string>
+    <string name="offsets_invalid_title">تعديلات الدقائق غير منطقية</string>
+    <string name="offsets_invalid_desc">تؤدي التعديلات اليدوية إلى عكس الترتيب الزمني للصلوات. تم إيقاف العد التنازلي حتى يتم تصحيحها.</string>
+    <string name="time_unavailable_hint">لا تحدث هذه الظاهرة الفلكية في هذا التاريخ</string>
+    <string name="legend_adjusted">معدّل: تم تطبيق قاعدة خطوط العرض العليا على أحد أوقات الشفق.</string>
+    <string name="legend_unavailable">— : لا تحدث الظاهرة الشمسية في هذا التاريخ وخط العرض.</string>
+    <string name="legend_manual_offsets">التعديلات اليدوية للدقائق مفعّلة في إعدادات الحساب.</string>
+
+    <!-- التقويم -->
+    <string name="calendar_col_day">اليوم</string>
+    <string name="action_open_day">عرض اليوم</string>
+
+    <!-- القبلة -->
+    <string name="qibla_bearing_label">اتجاه القبلة (من الشمال الجغرافي)</string>
+    <string name="qibla_distance_km">المسافة إلى الكعبة: %,d كم</string>
+    <string name="qibla_aligned_label">محاذٍ لاتجاه القبلة</string>
+    <string name="qibla_device_heading">اتجاه الجهاز: %1$d° (الشمال الحقيقي)</string>
+    <string name="qibla_static_fallback_hint">تعرض البوصلة اتجاه القبلة نسبةً إلى الشمال الجغرافي.</string>
+    <string name="qibla_no_sensor_title">مستشعر البوصلة غير متوفر</string>
+    <string name="qibla_no_sensor_desc">لا يحتوي هذا الجهاز على مستشعرات مغناطيسية. استخدم الدرجة الرقمية أعلاه مع بوصلة تقليدية.</string>
+    <string name="qibla_calibration_title">يُنصح بمعايرة البوصلة</string>
+    <string name="qibla_calibration_desc">تم رصد تداخل مغناطيسي. حرّك الجهاز بشكل رقم 8 بعيداً عن المعادن والمغناطيس.</string>
+    <string name="qibla_at_kaaba_title">عند الكعبة المشرفة</string>
+    <string name="qibla_at_kaaba_desc">موقعك المحدد عند الكعبة مباشرةً، لذا لا يُحدّد اتجاه بوصلة واحد هنا.</string>
+    <string name="qibla_antipode_title">النقطة المقابلة للكعبة</string>
+    <string name="qibla_antipode_desc">موقعك المحدد مقابل الكعبة تماماً على الكرة الأرضية، وجميع الاتجاهات متساوية المسافة.</string>
+
+    <!-- الموقع -->
+    <string name="location_setup_title">اختر موقعك</string>
+    <string name="location_setup_subtitle">تُحسب جميع أوقات الصلاة محلياً على جهازك دون إنترنت. اختر مدينة أو أدخل الإحداثيات والمنطقة الزمنية.</string>
+    <string name="location_title">الموقع</string>
+    <string name="location_tab_cities">المدن (بدون إنترنت)</string>
+    <string name="location_tab_manual">يدوي</string>
+    <string name="location_search_hint">ابحث عن مدينة أو دولة أو منطقة زمنية</string>
+    <string name="location_field_name">اسم الموقع (اختياري)</string>
+    <string name="location_field_lat">خط العرض</string>
+    <string name="location_field_lon">خط الطول</string>
+    <string name="location_selected_zone">المنطقة الزمنية (IANA): %1$s</string>
+    <string name="location_zone_search_hint">تصفية المناطق الزمنية (مثال: Europe/Berlin)</string>
+    <string name="location_custom_default_name">موقع مخصص</string>
+    <string name="location_error_lat">يجب أن يكون خط العرض بين -90 و 90.</string>
+    <string name="location_error_lon">يجب أن يكون خط الطول بين -180 و 180.</string>
+    <string name="location_error_zone">يرجى اختيار منطقة زمنية صالحة.</string>
+    <string name="action_save_location">حفظ الموقع</string>
+    <string name="action_use_current_location">استخدام موقع الجهاز الحالي</string>
+    <string name="gps_confirm_timezone_hint">تم الحصول على الإحداثيات. يرجى التحقق من الاسم والمنطقة الزمنية أدناه ثم الحفظ.</string>
+    <string name="gps_permission_denied">لم يُمنح إذن الموقع. يمكنك اختيار مدينة بدون إنترنت أو إدخال الإحداثيات يدوياً.</string>
+    <string name="gps_providers_disabled">خدمات الموقع معطلة على هذا الجهاز.</string>
+    <string name="gps_timeout">تعذر تحديد موقع GPS في الوقت المناسب. حاول مجدداً بالخارج أو اختر مدينة من القائمة.</string>
+
+    <!-- الإعدادات -->
+    <string name="settings_location">الموقع</string>
+    <string name="settings_location_unset">غير محدد</string>
+    <string name="settings_calculation">الحساب</string>
+    <string name="settings_calculation_summary">هامبورغ (17.7° / 4.5° / 15°) · %1$s</string>
+    <string name="settings_appearance">المظهر</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_about">حول التطبيق والحساب</string>
+    <string name="settings_about_summary">الزوايا، إصدار الملف، الخصوصية</string>
+
+    <!-- إعدادات الحساب -->
+    <string name="calc_profile_title">ملف التوافق لطريقة هامبورغ</string>
+    <string name="calc_profile_angles">الفجر %1$.1f° · المغرب %2$.1f° · العشاء %3$.1f°</string>
+    <string name="calc_profile_version">إصدار الملف: %1$s · الأفق 0.833° · دورتان</string>
+    <string name="calc_high_lat_title">قاعدة خطوط العرض العليا</string>
+    <string name="calc_asr_title">معامل ظل العصر</string>
+    <string name="calc_asr_standard">قياسي (1×)</string>
+    <string name="calc_asr_factor_two">المعامل 2 (2×)</string>
+    <string name="calc_imsak_title">هامش الإمساك</string>
+    <string name="calc_imsak_subtitle">دقائق قبل الفجر</string>
+    <string name="calc_minutes_value">%1$d دقيقة</string>
+    <string name="calc_offsets_title">التعديلات اليدوية للدقائق</string>
+    <string name="calc_offsets_semantics">تُطبق مرة واحدة بعد اشتقاق كل وقت. يُضبط هامش الإمساك بشكل منفصل أعلاه.</string>
+    <string name="action_reset_offsets">إعادة تعيين الكل</string>
+
+    <!-- المظهر واللغة -->
+    <string name="appearance_theme_section">السمة</string>
+    <string name="theme_system">افتراضي النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="appearance_dynamic_color">الألوان الديناميكية</string>
+    <string name="appearance_dynamic_color_desc">استخدام ألوان خلفية أندرويد بدلاً من الألوان الافتراضية.</string>
+    <string name="appearance_24h_format">تنسيق 24 ساعة</string>
+    <string name="appearance_24h_format_desc">عرض الأوقات بصيغة 18:05 بدلاً من 06:05 PM.</string>
+    <string name="language_system">لغة النظام</string>
+    <string name="language_german">Deutsch</string>
+    <string name="language_english">English</string>
+    <string name="language_arabic">العربية</string>
+
+    <!-- حول التطبيق -->
+    <string name="about_method_card_title">معاملات الحساب النشطة</string>
+    <string name="about_method_card_body">الزوايا: الفجر %1$.1f°، المغرب %2$.1f°، العشاء %3$.1f°، الأفق %4$.3f° (الارتفاع 0 م).\nالملف: %5$s\nقاعدة خطوط العرض العليا: %6$s\nالمنطقة الزمنية: %7$s\n\nتُقرّب جميع الأوقات إلى أقرب دقيقة كاملة بعد دورتي حساب فلكيتين.</string>
+    <string name="about_disclaimer_title">تنويه الحساب الفلكي</string>
+    <string name="about_disclaimer_body">تُحسب أوقات الصلاة فلكياً على الجهاز باستخدام معاملات طريقة المركز الإسلامي في هامبورغ. هذا التطبيق ليس تقويماً رسمياً معتمداً من المركز ولا يدّعي التطابق الكامل مع التطبيقات الأخرى قبل استكمال جميع اختبارات المقارنة الموسمية.</string>
+    <string name="about_privacy_title">العمل بدون إنترنت والخصوصية</string>
+    <string name="about_privacy_body">يعمل التطبيق بدون إنترنت بالكامل دون إذن الشبكة أو خوادم أو تتبع. إذن الموقع اختياري ويُستخدم فقط عند طلب موقعك الحالي. لا توجد إشعارات أو منبهات أو خدمات خلفية.</string>
+    <string name="about_version_title">الإصدار</string>
+    <string name="about_version_body">التطبيق %1$s · النواة %2$s</string>
+
+    <!-- إمكانية الوصول -->
+    <string name="cd_navigate_back">رجوع</string>
+    <string name="cd_change_location">تغيير الموقع</string>
+    <string name="cd_previous_day">اليوم السابق</string>
+    <string name="cd_next_day">اليوم التالي</string>
+    <string name="cd_previous_month">الشهر السابق</string>
+    <string name="cd_next_month">الشهر التالي</string>
+    <string name="cd_increase">زيادة</string>
+    <string name="cd_decrease">إنقاص</string>
+</resources>
